@@ -103,7 +103,6 @@
 
 **¿Listo para empezar tu proyecto? | Ready to start your project?**
 
--   **Correo | Email:** [yooungs.studios@proton.me](mailto:yooungs.studios@proton.me)
 -   **Idiomas | Languages:** Español (Nativo) & Inglés 
 
 <br>
